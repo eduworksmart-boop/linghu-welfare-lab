@@ -17,8 +17,9 @@
 
 Obsidian 駕駛艙（庫內路徑）為 `專案/令狐福利實驗室/專案工作流程.md`。
 
-## 2026-12-24｜AI 母語四格工單練習
+## 2026-12-24｜AI 母語四格工單練習與 AntiGravity 安裝
 
 - 已在 Codex 示範「整理提示詞」，將原提問整理成背景、任務、要求、材料四格，並提供改寫前後對照。
-- 下次可用一則常用提示詞試填四格。AntiGravity 版安裝及其餘資料包仍待決定。
-- 本次 Git 更新為交接紀錄，提交及推送待確認。
+- 已將 `ai-mother-tongue` 複製安裝至 AntiGravity 全域 Skills（`C:\Users\acer\.gemini\config\skills\ai-mother-tongue\`），新開對話即可自動載入使用。
+- 下一步：可用一則常用提示詞測試 AntiGravity 的「整理提示詞」功能，並決定是否領取新手大禮包的其餘免費資料包。
+- Push 狀態：已確認提交並推送至 `origin/main`。
